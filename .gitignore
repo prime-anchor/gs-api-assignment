@@ -1,0 +1,15 @@
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# macOS
+.DS_Store
+
+# Local editor settings
+.vscode/
+
+# Dependencies and logs
+node_modules/
+*.log

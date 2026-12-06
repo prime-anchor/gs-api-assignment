@@ -1,0 +1,49 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #20242b;
+  background: #fff;
+  line-height: 1.65;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+.container { width: min(100% - 2rem, 56rem); margin-inline: auto; }
+header { border-bottom: 1px solid #dde2e7; }
+.brand, .section-heading, .actions, .form-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .65rem 1rem;
+}
+.brand { padding-block: 1.25rem; }
+.brand span, dt, .note, #visibility-note { color: #505965; }
+main { padding-block: .5rem 2rem; }
+section { padding-block: 1.5rem; border-bottom: 1px solid #dde2e7; }
+section:last-child { border-bottom: 0; }
+h1, h2, h3, p, dl, ul, dd { margin: 0; }
+h1 { font-size: 1.5rem; letter-spacing: -.025em; }
+h2 { font-size: 1.15rem; }
+h3 { font-size: 1rem; }
+form, section > p, .note { margin-top: .75rem; }
+label { display: block; margin-bottom: .35rem; }
+input, button { font: inherit; border: 1px solid #9fa9b5; border-radius: .35rem; padding: .5rem .75rem; }
+input { flex: 1 1 20rem; min-width: 0; }
+button { background: #26465e; color: #fff; border-color: #26465e; cursor: pointer; }
+button.secondary { background: #fff; color: #26465e; border-color: #9fa9b5; }
+button:disabled { cursor: default; opacity: .55; }
+:focus-visible { outline: 2px solid #326991; outline-offset: 2px; }
+a { color: #234d6b; text-underline-offset: .16em; }
+dd, p, li { overflow-wrap: anywhere; }
+dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: .35rem 1.5rem; margin-block: .9rem 1rem; }
+#status { background: #edf1f4; border-radius: .3rem; padding: .15rem .55rem; font-size: .9rem; }
+#status[data-state="unverified"], #status[data-state="unavailable"] { background: #f9eedf; color: #67441b; }
+#services { padding: 0; list-style: none; }
+#services li { border-top: 1px solid #dde2e7; margin-top: .6rem; padding-top: .6rem; }
+.price { color: #505965; }
+[hidden] { display: none !important; }
+
+@media (max-width: 34rem) {
+  dl { grid-template-columns: minmax(0, 1fr); gap: .1rem; }
+  dd { margin-bottom: .5rem; }
+}
